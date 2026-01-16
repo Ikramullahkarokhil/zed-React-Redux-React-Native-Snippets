@@ -1,0 +1,8 @@
+id = "react-snippets-ikram"
+name = "React/Redux/React-Native Snippets (Ikram)"
+version = "1.0.0"
+schema_version = 1
+authors = ["Ikramullah <ikramullahkarokhail@gmail.com>"]
+description = "Converted ES7+ React/Redux/React-Native snippets from the popular VSCode extension, adapted for Zed with support for .js/.jsx"
+repository = "https://github.com/Ikramullahkarokhil/zed-React-Redux-React-Native-Snippets"
+snippets = "./snippets/javascript.json"
